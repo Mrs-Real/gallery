@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GALLERY | jademonreal.com</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="gallery-bg">
+
+  <div class="viewport">
+    <main class="safety-box">
+
+      <!-- VIEW 1: GALLERY MENU LIST -->
+      <section id="galleryMenuView" class="gallery-menu-view">
+        <div class="scroll-area">
+          <ul id="galleryMenuList" class="gallery-list">
+            <!-- Automatically generated from the items array below -->
+          </ul>
+        </div>
+
+        <nav class="bottom-nav">
+          <div class="nav-divider"></div>
+          <a href="index.html" class="nav-action">HOME</a>
+        </nav>
+      </section>
+
+      <!-- VIEW 2: SINGLE IMAGE VIEWER -->
+      <section id="viewerView" class="viewer-view hidden">
+        <div>
+          <div class="stage">
+            <!-- Left / Previous Button -->
+	   <button class="arrow-btn" id="prevBtn" aria-label="Previous image">
+ 	     <svg width="10" height="12" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  	       <polyline points="11,2 3,9 11,16" />
+ 	     </svg>
+	   </button>
+
+            <div class="image-wrapper">
+              <img id="galleryImg" src="" alt="">
+
+		 <div class="caption">
+            <h2 id="imgTitle"></h2>
+            <time id="imgDate"></time>
+          </div>
+            </div>
+
+            <!-- Right / Next Button -->
+	   <button class="arrow-btn" id="nextBtn" aria-label="Next image">
+  	     <svg width="10" height="12" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+   	       <polyline points="5,2 13,9 5,16" />
+  	     </svg>
+	   </button>
+          </div>
+
+        </div>
+
+        <!-- Stacked GALLERY (above line) & HOME (below line) -->
+        <nav class="bottom-nav">
+          <button id="viewerGalleryBtn" class="nav-action">GALLERY</button>
+          <div class="nav-divider"></div>
+          <a href="index.html" class="nav-action">HOME</a>
+        </nav>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    // Add your 25-50 gallery items below. Copy and paste blocks as needed.
+    const items = [
+      {
+        src: "GALLERY/autumn walk.png",
+        title: "autumn walk",
+        date: ""
+      },
+      {
+        src: "GALLERY/cherry poolrooms.png",
+        title: "cherry poolrooms",
+        date: "OCTOBER 2026"
+      },
+      {
+        src: "GALLERY/endora 001.png",
+        title: "endora 001",
+        date: "NOVEMBER 2026"
+      },
+     {
+        src: "GALLERY/endora 002.png",
+        title: "endora 002",
+        date: "NOVEMBER 2026"
+      },
+     {
+        src: "GALLERY/endora 003.png",
+        title: "endora 003",
+        date: "NOVEMBER 2026"
+      },
+     {
+        src: "GALLERY/endora 004.png",
+        title: "endora 004",
+        date: "NOVEMBER 2026"
+      },
+     {
+        src: "GALLERY/endora bag.png",
+        title: "endora bag",
+        date: "NOVEMBER 2026"
+      },
+     {
+        src: "GALLERY/gallery wall.png",
+        title: "gallery wall",
+        date: ""
+      },
+     {
+        src: "GALLERY/ghost recital.png",
+        title: "ghost recital",
+        date: "DECEMBER 2026"
+      },
+     {
+        src: "GALLERY/gladys kravitz.png",
+        title: "gladys kravitz",
+        date: "DECEMBER 2026"
+      },
+     {
+        src: "GALLERY/goofy little guy.png",
+        title: "goofy little guy",
+        date: "SEPTEMBER 2026"
+      },
+     {
+        src: "GALLERY/heather 01.png",
+        title: "heather 01",
+        date: "DECEMBER 2026"
+      },
+     {
+        src: "GALLERY/heather 02.png",
+        title: "heather 02",
+        date: "DECEMBER 2026"
+      },
+    {
+        src: "GALLERY/heirloom potato.png",
+        title: "heirloom potato",
+        date: "AUGUST 2026"
+      },
+    {
+        src: "GALLERY/jim downey.png",
+        title: "jim downey",
+        date: "AUGUST 2026"
+      },
+    {
+        src: "GALLERY/lemon patio party 01.png",
+        title: "lemon patio party 02",
+        date: ""
+      },
+    {
+        src: "GALLERY/lemon patio party 02.png",
+        title: "lemon patio party 02",
+        date: ""
+      },
+    {
+        src: "GALLERY/moka pot.png",
+        title: "moka pot",
+        date: "NOVEMBER 2026"
+      },
+    {
+        src: "GALLERY/mountain valley sunset.png",
+        title: "mountain valley sunset",
+        date: "OCTOBER 2026"
+      },
+    {
+        src: "GALLERY/orb lady.png",
+        title: "orb lady",
+        date: "NOVEMBER 2026"
+      },
+    {
+        src: "GALLERY/original pools.png",
+        title: "original pools",
+        date: ""
+      },
+    {
+        src: "GALLERY/seaside or.png",
+        title: "seaside or",
+        date: "NOVEMBER 2026"
+      },
+    {
+        src: "GALLERY/space toast.png",
+        title: "space toast",
+        date: ""
+      },
+    {
+        src: "GALLERY/tiny desert.png",
+        title: "tiny desert",
+        date: ""
+      },
+    {
+        src: "GALLERY/vertical earth tone rainbow sunset.png",
+        title: "vertical earth tone rainbow sunset",
+        date: ""
+      },
+    {
+        src: "GALLERY/vision board.png",
+        title: "vision board",
+        date: "DECEMBER 2023"
+      },
+    {
+        src: "GALLERY/yaylianna.png",
+        title: "yaylianna",
+        date: "AUGUST 2026"
+      },
+    ];
+
+    let currentIndex = 0;
+
+    const galleryMenuView = document.getElementById("galleryMenuView");
+    const viewerView = document.getElementById("viewerView");
+    const galleryMenuList = document.getElementById("galleryMenuList");
+
+    const imgEl = document.getElementById("galleryImg");
+    const titleEl = document.getElementById("imgTitle");
+    const dateEl = document.getElementById("imgDate");
+
+    const viewerGalleryBtn = document.getElementById("viewerGalleryBtn");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    // Build the Gallery Menu list from the items array
+    items.forEach((item, index) => {
+      const li = document.createElement("li");
+      const btn = document.createElement("button");
+      btn.className = "gallery-item-btn";
+      btn.textContent = item.title;
+      btn.addEventListener("click", () => openSlide(index));
+      li.appendChild(btn);
+      galleryMenuList.appendChild(li);
+    });
+
+    function showGalleryMenu() {
+      viewerView.classList.add("hidden");
+      galleryMenuView.classList.remove("hidden");
+    }
+
+    function openSlide(index) {
+      currentIndex = index;
+      const item = items[currentIndex];
+
+      imgEl.src = item.src;
+      imgEl.alt = item.title;
+      titleEl.textContent = item.title;
+      dateEl.textContent = item.date;
+
+      galleryMenuView.classList.add("hidden");
+      viewerView.classList.remove("hidden");
+
+      // Preload adjacent images for instant arrow taps
+      if (items[currentIndex + 1]) {
+        new Image().src = items[currentIndex + 1].src;
+      }
+      if (items[currentIndex - 1]) {
+        new Image().src = items[currentIndex - 1].src;
+      }
+    }
+
+    viewerGalleryBtn.addEventListener("click", showGalleryMenu);
+
+    prevBtn.addEventListener("click", () => {
+      if (currentIndex === 0) {
+        showGalleryMenu();
+      } else {
+        openSlide(currentIndex - 1);
+      }
+    });
+
+    nextBtn.addEventListener("click", () => {
+      if (currentIndex === items.length - 1) {
+        showGalleryMenu();
+      } else {
+        openSlide(currentIndex + 1);
+      }
+    });
+  </script>
+
+</body>
+</html>

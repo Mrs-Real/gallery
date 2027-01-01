@@ -1,0 +1,413 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F9FFF3; /* LIGHTEST CREAM */
+  color: #013232;            /* DARK TEAL */
+  font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; /* CLEAN AND MODERN */
+  display: flex;
+  background-repeat: no-repeat;
+  justify-content: center;
+  min-height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+}
+
+body.home-bg {
+  background-image: url('ASSETS/homeBG.jpg');
+}
+
+body.contact-bg {
+  background-image: url('ASSETS/contactBG.jpg');
+  color: #F9FFF3; /*LIGHTEST CREAM */
+}
+
+body.contact-bg .nav-divider,
+body.contact-bg .nav-divider::before {
+  background-color: #F9FFF3; /* LIGHTEST CREAM */
+}
+
+body.gallery-bg {
+  background-image: url('ASSETS/manifestoBG.jpg');
+}
+
+body.manifesto-bg {
+  background-image: url('ASSETS/manifestoBG.jpg');
+}
+
+body.licenses-bg {
+  background-image: url('ASSETS/manifestoBG.jpg');
+}
+
+/* 430x932 Mobile Viewport Frame */
+.viewport {
+  width: 100%;
+  max-width: 430px;
+  height: 932px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+/* 360x640 Vital Information Safety Box */
+.safety-box {
+  width: 360px;
+  height: 640px;
+  margin-top: 66px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* =========================================
+   1. HOME PAGE MENU (MATCHING MOCKUP 1)
+   ========================================= */
+.home-nav {
+  margin-top: 85px; /* Positions menu down from top of safety box */
+  width: 265px;     /* Controls where the horizontal lines end on the right */
+}
+
+.home-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.home-item {
+  position: relative;
+  width: 100%;
+  text-align: right;
+  padding-bottom: 4px;
+  border-bottom: 1.5px solid #013232 /* DARKEST TEAL */
+}
+
+/* Extends each home menu rule 35px left to reach the 430px screen edge */
+.home-item::before {
+  content: "";
+  position: absolute;
+  bottom: -1.5px;
+  Left: -35px;
+  width: 35px;
+  height: 1.5px;
+  background-color: #013232 /* DARKEST TEAL */
+}
+
+.home-link {
+  display: block;
+  width: 100%;
+  font-size: 30px; /* PLACEHOLDER */
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-link:hover,
+.home-link:active {
+  opacity: 0.75;
+}
+
+/* Invisible but clickable MANIFESTO row (keeps its line & spacing) */
+.invisible-link {
+  opacity: 0;
+  color: transparent;
+  user-select: none;
+}
+
+.invisible-link:hover,
+.invisible-link:active {
+  opacity: 0;
+}
+
+/* =========================================
+   2. GALLERY MENU LIST (MATCHING MOCKUP 2)
+   ========================================= */
+.gallery-menu-view {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.scroll-area {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-left: 20px; /* Indents list slightly inside safety box like mockup */
+  padding-right: 8px;
+  margin-bottom: 24px;
+}
+
+/* TEXT BOX TREATMENT VS ITEMIZED LISTS */
+/* Keep your shared .scroll-area rule untouched so both pages scroll the same */
+.scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  padding-left: 20px;
+  padding-right: 8px;
+  margin-bottom: 24px;
+}
+
+/* Isolated spacing rules for text boxes calling this style ONLY */
+.text-content p,
+.text-content ul {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.text-content ul {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.text-content li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.text-content h2 {
+  margin-top: 28px;
+  margin-bottom: 10px;
+}
+
+.text-content h3 {
+  margin-top: 22px;
+  margin-bottom: 8px;
+}
+
+.text-content > :first-child {
+  margin-top: 0;
+}
+/* BACK TO THE GALLERY STUFF */
+
+.gallery-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.gallery-item-btn {
+  background: none;
+  border: none;
+  padding: 2px 0;
+  font-family: inherit;
+  font-size: 13px; /* PLACEHOLDER */
+  font-weight: 700;
+  line-height: 1.3;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.gallery-item-btn:hover,
+.gallery-item-btn:active {
+  text-decoration: underline;
+}
+
+/* CENTERING AN SVG INSIDE THE SAFETY BOX ANCHORED AT THE TOP */
+
+.centered-svg {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: flex-start; /* Anchors to the top */
+  padding-left: 0;         /* Overrides the 20px left indent from .scroll-area */
+  padding-right: 0;
+}
+
+.centered-svg img {
+  max-width: 100%;
+  max-height: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =========================================
+   3. SINGLE IMAGE VIEWER (MATCHING MOCKUP 3)
+   ========================================= */
+.viewer-view {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.stage {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 237px;
+}
+
+/* 20pt Square Arrow Buttons */
+.arrow-btn {
+  width: 20pt;
+  height: 20pt;
+  padding: 0;
+  Margin-top: 117px;
+  border: 1px solid #013232; /* Keeps the circular edge visible when background turns #F9FFF3 */
+  border-radius: 50%;
+  background-color: #013232;
+  color: #F9FFF3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent; /* Removes default mobile browser tap flash */
+}
+
+.arrow-btn:active {
+  background-color: #F9FFF3;
+  color: #013232;
+}
+
+.arrow-btn svg {
+  display: block;
+}
+
+.arrow-btn:active {
+  transform: scale(0.92);
+}
+
+/* Fixed 237px Width Container with Auto Height */
+.image-wrapper {
+  width: 237px;
+  flex-shrink: 0;
+}
+
+.image-wrapper img {
+  width: 237px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+/* Caption aligned directly beneath the 237px image */
+.caption {
+  width: 237px;
+  margin: 26px auto 0 auto;
+  text-align: left;
+}
+
+.caption h2 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  Margin-top: 0;
+  margin-bottom: 6px;
+}
+
+.caption time {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* =========================================
+   SHARED BOTTOM NAVIGATION BAR
+   ========================================= */
+.bottom-nav {
+  width: 288px; /* Matches right-aligned line termination in mockups 2 & 3 */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.nav-divider {
+  position: relative;
+  width: 100%;
+  height: 1.5px;
+  background-color: #013232; /* PLACEHOLDER */
+  margin: 4px 0;
+}
+
+/* Extends the horizontal line 35px left to reach the 430px screen edge */
+.nav-divider::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -35px;
+  width: 35px;
+  height: 1.5px;
+  background-color: #013232; /* PLACEHOLDER */
+}
+
+.nav-action {
+  background: none;
+  border: none;
+  font-family: inherit;
+  color: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 2px 0;
+}
+
+.nav-action:hover,
+.nav-action:active {
+  text-decoration: underline;
+}
+
+/* =============================
+   VIDEO CONTAINER RULES WITH MUTE TOGGLE
+   ============================= */
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+}
+
+.video-wrapper video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6pt;
+  overflow: hidden;
+}
+
+.mute-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  width: 20pt;
+  height: 20pt;
+  padding: 0;
+  border: 1px solid #013232;
+  border-radius: 50%;
+  background-color: #013232;
+  color: #F9FFF3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mute-btn svg {
+  display: block;
+}
+
+.mute-btn:active {
+  background-color: #F9FFF3;
+  color: #013232;
+  transform: scale(0.92);
+}

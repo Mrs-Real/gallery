@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT | jademonreal.com</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="contact-bg">
+
+  <div class="viewport">
+    <main class="safety-box">
+
+      <section class="scroll-area">
+  <div class="video-wrapper">
+    <video id="bgVideo" autoplay muted loop playsinline>
+      <source src="ASSETS/contact.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <button id="muteBtn" class="mute-btn" aria-label="Unmute video">
+      <!-- Muted Icon (Shown by default) -->
+      <svg class="icon-muted" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+
+      <!-- Unmuted Icon (Hidden until clicked) -->
+      <svg class="icon-unmuted" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+    </button>
+  </div>
+</section>
+
+
+      <nav class="bottom-nav">
+        <div class="nav-divider"></div>
+        <a href="index.html" class="nav-action">HOME</a>
+      </nav>
+
+    </main>
+  </div>
+
+<script>
+  const video = document.getElementById('bgVideo');
+  const muteBtn = document.getElementById('muteBtn');
+  const iconMuted = muteBtn.querySelector('.icon-muted');
+  const iconUnmuted = muteBtn.querySelector('.icon-unmuted');
+
+  muteBtn.addEventListener('click', () => {
+    video.muted = !video.muted;
+    iconMuted.style.display = video.muted ? 'block' : 'none';
+    iconUnmuted.style.display = video.muted ? 'none' : 'block';
+    muteBtn.setAttribute('aria-label', video.muted ? 'Unmute video' : 'Mute video');
+  });
+</script>
+
+</body>
+</html>
