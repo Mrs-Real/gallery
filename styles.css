@@ -42,26 +42,38 @@ body.licenses-bg {
   background-image: url('ASSETS/manifestoBG.jpg');
 }
 
-/* 430x932 Mobile Viewport Frame */
+/* Adapts to the actual visible mobile screen height */
 .viewport {
   width: 100%;
   max-width: 430px;
-  height: 912px; /* brought up from 932 as an experiment in raising the home nav bar */
+  min-height: 100dvh; /* Replaces hardcoded 912px */
+  margin: 0 auto;     /* Centers the mobile frame on desktop */
   position: relative;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
   overflow-x: hidden;
+  
+  /* Respects device notches and home bars */
+  padding-top: env(safe-area-inset-top, 16px);
+  padding-bottom: env(safe-area-inset-bottom, 16px);
 }
 
-/* 360x640 Vital Information Safety Box */
+/* Constrains vital content safely inside the visible area */
 .safety-box {
-  width: 360px;
-  height: 620px; /* brouht up from 640 as an experiment in raising the home nav bar */
-  margin-top: 66px;
+  width: 100%;
+  max-width: 360px;
+  flex: 1;            /* Fills available vertical space safely */
+  max-height: 640px;  /* Caps height without breaking smaller screens */
+  margin: auto 0;     /* Vertically centers the safe zone */
+  padding: 0 16px;    /* Prevents text from touching screen edges */
+  box-sizing: border-box;
+  
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
+
 
 .hidden {
   display: none !important;
