@@ -52,6 +52,8 @@ body.licenses-bg {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding-top: 40px;      /* Pushes the centered safe zone downward */
+  box-sizing: border-box; /* Keeps total height within 100dvh */
   overflow-x: hidden;
   
   /* Respects device notches and home bars */
