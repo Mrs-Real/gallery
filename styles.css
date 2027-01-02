@@ -60,6 +60,7 @@ body.licenses-bg {
   padding-bottom: env(safe-area-inset-bottom, 16px);
 }
 
+
 /* Constrains vital content safely inside the visible area */
 .safety-box {
   width: 100%;
@@ -69,6 +70,7 @@ body.licenses-bg {
   margin: 0;          /* Replaces margin: auto 0 so padding-top controls the top position */
   padding: 0 16px;
   box-sizing: border-box;
+  border: 2px solid red; /* testing the box appearance, will delete with next commit */
   
   display: flex;
   flex-direction: column;
