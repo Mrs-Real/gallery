@@ -46,18 +46,17 @@ body.licenses-bg {
 .viewport {
   width: 100%;
   max-width: 430px;
-  min-height: 100dvh; /* Replaces hardcoded 912px */
-  margin: 0 auto;     /* Centers the mobile frame on desktop */
+  min-height: 100dvh;
+  margin: 0 auto;
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: 40px;      /* Pushes the centered safe zone downward */
-  box-sizing: border-box; /* Keeps total height within 100dvh */
+  box-sizing: border-box;
   overflow-x: hidden;
   
-  /* Respects device notches and home bars */
-  padding-top: env(safe-area-inset-top, 16px);
+  /* Combines your 40px top spacing with device notch safe areas */
+  padding-top: calc(40px + env(safe-area-inset-top, 0px));
   padding-bottom: env(safe-area-inset-bottom, 16px);
 }
 
@@ -65,17 +64,16 @@ body.licenses-bg {
 .safety-box {
   width: 100%;
   max-width: 360px;
-  flex: 1;            /* Fills available vertical space safely */
-  max-height: 640px;  /* Caps height without breaking smaller screens */
-  margin: auto 0;     /* Vertically centers the safe zone */
-  padding: 0 16px;    /* Prevents text from touching screen edges */
+  flex: 1;
+  max-height: 640px;
+  margin: 0;          /* Replaces margin: auto 0 so padding-top controls the top position */
+  padding: 0 16px;
   box-sizing: border-box;
   
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
-
 
 .hidden {
   display: none !important;
