@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="100%" height="100%" viewBox="0 0 279 494" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
-    <g transform="matrix(1,0,0,1,0,0.001)">
-        <g>
+<svg width="100%" height="100%" viewBox="0 0 308 544" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,14.119433,25.001)">
+        <g transform="matrix(1.099324,0,0,1.099324,-14.104665,-23.999901)">
             <path d="M4.833,1.667L27.833,1.667L45.666,71.5L45.999,71.5L45.999,1.667L62.332,1.667L62.332,118.334L43.499,118.334L21.499,33.167L21.166,33.167L21.166,118.334L4.833,118.334L4.833,1.667Z" style="fill:rgb(1,50,50);fill-rule:nonzero;"/>
             <path d="M102.5,120C93.5,120 86.611,117.444 81.833,112.333C77.055,107.222 74.666,100 74.666,90.666L74.666,29.333C74.666,20 77.055,12.777 81.833,7.666C86.611,2.555 93.5,-0.001 102.5,-0.001C111.5,-0.001 118.389,2.555 123.167,7.666C127.945,12.777 130.334,19.999 130.334,29.333L130.334,90.666C130.334,99.999 127.945,107.222 123.167,112.333C118.389,117.444 111.5,120 102.5,120ZM102.5,103.333C108.833,103.333 112,99.5 112,91.833L112,28.166C112,20.499 108.833,16.666 102.5,16.666C96.167,16.666 93,20.499 93,28.166L93,91.833C93,99.5 96.167,103.333 102.5,103.333Z" style="fill:rgb(1,50,50);fill-rule:nonzero;"/>
             <path d="M138.333,1.667L156,1.667L164.167,91.334L164.5,91.334L173.167,1.667L193.167,1.667L201.834,91.334L202.167,91.334L210.334,1.667L226.167,1.667L214.334,118.334L191.501,118.334L183.168,39.667L182.835,39.667L174.502,118.334L150.169,118.334L138.336,1.667L138.333,1.667Z" style="fill:rgb(1,50,50);fill-rule:nonzero;"/>
