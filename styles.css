@@ -46,35 +46,34 @@ body.licenses-bg {
 .viewport {
   width: 100%;
   max-width: 430px;
-  min-height: 100dvh;
-  margin: 0 auto;
+  min-height: 100dvh; /* Replaces hardcoded 912px */
+  margin: 0 auto;     /* Centers the mobile frame on desktop */
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  box-sizing: border-box;
   overflow-x: hidden;
   
-  /* Combines your 40px top spacing with device notch safe areas */
-  padding-top: calc(40px + env(safe-area-inset-top, 0px));
+  /* Respects device notches and home bars */
+  padding-top: env(safe-area-inset-top, 24px);
   padding-bottom: env(safe-area-inset-bottom, 16px);
 }
-
 
 /* Constrains vital content safely inside the visible area */
 .safety-box {
   width: 100%;
   max-width: 360px;
-  flex: 1;
-  max-height: 640px;
-  margin: 0;          /* Replaces margin: auto 0 so padding-top controls the top position */
-  padding: 0 16px;
+  flex: 1;            /* Fills available vertical space safely */
+  max-height: 640px;  /* Caps height without breaking smaller screens */
+  margin: auto 0;     /* Vertically centers the safe zone */
+  padding: 0 16px;    /* Prevents text from touching screen edges */
   box-sizing: border-box;
   
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
+
 
 .hidden {
   display: none !important;
