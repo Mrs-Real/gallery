@@ -55,7 +55,7 @@ body.licenses-bg {
   overflow-x: hidden;
   
   /* Respects device notches and home bars */
-  padding-top: env(safe-area-inset-top, 24px);
+  padding-top: env(safe-area-inset-top, 16px);
   padding-bottom: env(safe-area-inset-bottom, 16px);
 }
 
